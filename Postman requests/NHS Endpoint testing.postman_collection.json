@@ -1,0 +1,60 @@
+{
+	"info": {
+		"_postman_id": "7871d44b-59a0-445b-b2c4-beec04339abd",
+		"name": "NHS Endpoint testing",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "38086387"
+	},
+	"item": [
+		{
+			"name": "Get valid patient",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5089/patient?id=1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5089",
+					"path": [
+						"patient"
+					],
+					"query": [
+						{
+							"key": "id",
+							"value": "1"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get non existant patient",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5089/patient?id=10",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5089",
+					"path": [
+						"patient"
+					],
+					"query": [
+						{
+							"key": "id",
+							"value": "10"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
